@@ -21,6 +21,8 @@ API_GTW: The entry point to the main application.
 
 VCP: A Private VPC where the Containers will be running. Only accessible through the API_GTW
 
+Secrets Manager: Used to store all the env configs for the ECS Tasks
+
 
 #### IAC
 
